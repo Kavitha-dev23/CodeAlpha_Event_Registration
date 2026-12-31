@@ -1,0 +1,298 @@
+/* Admin Background Image */
+
+body {
+    background:
+        linear-gradient(
+            rgba(255, 240, 245, 0.78),
+            rgba(248, 187, 208, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1600")
+        center / cover fixed !important;
+}
+
+/* Admin Content */
+#content,
+#content-main {
+    background: transparent !important;
+}
+
+/* Dashboard Cards */
+.module {
+    background: rgba(255, 255, 255, 0.94) !important;
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+/* Increase Admin Font Size */
+
+body {
+    font-size: 16px !important;
+}
+
+#content {
+    font-size: 16px !important;
+}
+
+#content h1 {
+    font-size: 28px !important;
+}
+
+.module caption,
+.module h2 {
+    font-size: 19px !important;
+}
+
+#nav-sidebar,
+#nav-sidebar a {
+    font-size: 16px !important;
+}
+
+.button,
+input,
+select,
+textarea {
+    font-size: 16px !important;
+}
+
+/* Center Dashboard Layout */
+
+#content {
+    max-width: 1250px !important;
+    margin: 0 auto !important;
+    padding: 30px 25px !important;
+}
+
+#content-main {
+    width: 65% !important;
+    box-sizing: border-box;
+}
+
+#content-related {
+    width: 30% !important;
+    box-sizing: border-box;
+}
+
+/* Pink Header */
+
+#header {
+    background: linear-gradient(135deg, #ad1457, #d81b60) !important;
+}
+
+/* Pink Section Bars */
+
+.module h2,
+.module caption,
+.inline-group h2 {
+    background: linear-gradient(135deg, #ad1457, #d81b60) !important;
+    color: white !important;
+}
+
+/* Pink Links */
+
+a:link,
+a:visited {
+    color: #ad1457;
+}
+
+/* Dashboard Cards */
+
+.module,
+#content-related {
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 767px) {
+    #content-main,
+    #content-related {
+        width: 100% !important;
+        float: none !important;
+    }
+}
+
+/* Full Width Admin Dashboard */
+
+#content {
+    max-width: none !important;
+    width: calc(100% - 50px) !important;
+    margin: 0 auto !important;
+    padding: 30px 15px !important;
+    box-sizing: border-box !important;
+}
+
+/* Dashboard Layout */
+
+#content-main {
+    width: 68% !important;
+    box-sizing: border-box;
+}
+
+#content-related {
+    width: 29% !important;
+    box-sizing: border-box;
+}
+
+/* Pink Header */
+
+#header,
+div#header {
+    background: linear-gradient(135deg, #ad1457, #d81b60) !important;
+}
+
+/* Pink Section Headings */
+
+.module h2,
+.module caption,
+.inline-group h2,
+#content-main .module caption {
+    background: linear-gradient(135deg, #ad1457, #d81b60) !important;
+    color: white !important;
+}
+
+/* Pink Buttons */
+
+.button,
+input[type="submit"],
+input[type="button"],
+.submit-row input,
+a.addlink,
+a.changelink {
+    background: #d81b60 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+}
+
+.button:hover,
+input[type="submit"]:hover,
+.submit-row input:hover {
+    background: #880e4f !important;
+}
+
+/* Background for All Admin Pages */
+
+body,
+#container {
+    background:
+        linear-gradient(
+            rgba(255, 240, 245, 0.78),
+            rgba(248, 187, 208, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1600")
+        center / cover fixed !important;
+}
+
+/* White Content Panels */
+
+.module,
+#content-related,
+.results,
+fieldset,
+.inline-group {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border-radius: 10px !important;
+}
+
+/* Larger Text */
+
+body {
+    font-size: 16px !important;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 767px) {
+    #content-main,
+    #content-related {
+        width: 100% !important;
+        float: none !important;
+    }
+}
+
+/* Move Recent Actions Slightly Left */
+
+#content-related {
+    margin-right: 20px !important;
+    margin-left: 0 !important;
+}
+
+/* Pink Search Box */
+
+#changelist-search input,
+#changelist-filter input[type="text"],
+#changelist-filter select,
+#toolbar input {
+    background: #fff0f5 !important;
+    border: 1px solid #d81b60 !important;
+    border-radius: 6px !important;
+    color: #880e4f !important;
+    padding: 9px !important;
+}
+
+/* Pink Dropdown Boxes */
+
+select,
+select option,
+.selector select {
+    background-color: #fff0f5 !important;
+    color: #880e4f !important;
+    border: 1px solid #d81b60 !important;
+}
+
+/* Pink Search and Filter Areas */
+
+#changelist-filter,
+#changelist-filter h2,
+#changelist-filter h3 {
+    background: #fce4ec !important;
+    color: #ad1457 !important;
+}
+
+/* Pink Table Header */
+
+#result_list thead th {
+    background: #d81b60 !important;
+    color: white !important;
+}
+
+/* Pink Table Rows */
+
+#result_list tbody tr:nth-child(even) {
+    background: #fff0f5 !important;
+}
+
+#result_list tbody tr:nth-child(odd) {
+    background: rgba(255, 255, 255, 0.92) !important;
+}
+
+/* Pink Text Fields */
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+textarea {
+    background: #fff0f5 !important;
+    border: 1px solid #e8a3bf !important;
+    color: #880e4f !important;
+}
+/* Increase Admin Font Size */
+body {
+    font-size: 18px !important;
+}
+
+#content h1 {
+    font-size: 30px !important;
+}
+
+#content h2,
+.module caption {
+    font-size: 22px !important;
+}
+
+#content p,
+#content li,
+#content a,
+#nav-sidebar a {
+    font-size: 18px !important;
+}
